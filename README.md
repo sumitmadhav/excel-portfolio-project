@@ -126,4 +126,4 @@ This repository is maintained by Sumit Suresh Madhav, a Data Analyst with over 8
 
 - **Name**: Sumit Suresh Madhav
 - **Title**: Data Analyst
-- **Email**: madhavsumit369@gmail.com
+- **Email**: sumit11bhaga@gmail.com
